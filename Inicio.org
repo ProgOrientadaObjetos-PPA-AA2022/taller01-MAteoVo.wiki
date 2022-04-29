@@ -15,5 +15,4 @@
 ** *BIBLIOGRAFIA* 
 *** Alarcón, J. M., y JMAlarcon. (s/f). Los conceptos fundamentales sobre Programación Orientada Objetos explicados de manera simple. campusMVP.es. Recuperado el 28 de abril de 2022, de https://www.campusmvp.es/recursos/post/los-conceptos-fundamentales-sobre-programacion-orientada-objetos-explicados-de-manera-simple.aspx 
 *** Qué es la programacion orientada a objetos. (2001, julio 24). Desarrolloweb.Com. https://desarrolloweb.com/articulos/499.php
-![Untitled Workspace](https://user-images.githubusercontent.com/92600421/165882909-96669a16-d975-434b-b6de-ed63ede74906.png)
 
