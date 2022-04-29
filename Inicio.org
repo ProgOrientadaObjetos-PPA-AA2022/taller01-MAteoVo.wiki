@@ -1,3 +1,5 @@
+
+![Untitled Workspace](https://user-images.githubusercontent.com/92600421/165882826-dbbbc274-1bc9-481b-be1f-966b7ec5925e.png)
 * *Programación orientada a objetos* 
 ** ¿Qué es? 
 *** La programación Orientada a objetos se define como un paradigma de la programación, una manera de programar específica, donde se organiza el código en unidades denominadas clases, de las cuales se crean objetos que se relacionan entre sí para conseguir los objetivos de las aplicaciones. Con la Programación Orientada a Objetos se busca resolver determinadas situaciones, creando mejores condiciones para poder desarrollar aplicaciones cada vez más complejas, sin que el código se vuelva un caos. Además, se pretende dar una de pautas para realizar las cosas de manera que otras personas puedan utilizarlas y adelantar su trabajo, lo que deriva en mayores facilidades para la reutilización del código. 
